@@ -1,0 +1,42 @@
+﻿[
+  {
+    "Id": 1,
+    "Title": "Enable Two-Factor Authentication",
+    "Description": "Set up 2FA on email and banking accounts",
+    "Reminder": "Remind me in 3 days",
+    "IsComplete": false,
+    "CreatedAt": "2026-06-14 10:30"
+  },
+  {
+    "Id": 2,
+    "Title": "Review Privacy Settings",
+    "Description": "Check social media privacy settings on all platforms",
+    "Reminder": "",
+    "IsComplete": true,
+    "CreatedAt": "2026-06-14 10:35"
+  },
+  {
+    "Id": 3,
+    "Title": "Update Antivirus Software",
+    "Description": "Update antivirus and run full system scan",
+    "Reminder": "Remind me in 5 days",
+    "IsComplete": false,
+    "CreatedAt": "2026-06-14 11:00"
+  },
+  {
+    "Id": 4,
+    "Title": "Backup Important Files",
+    "Description": "Backup documents and photos to external drive and cloud",
+    "Reminder": "Remind me next week",
+    "IsComplete": false,
+    "CreatedAt": "2026-06-14 11:15"
+  },
+  {
+    "Id": 5,
+    "Title": "Update All Passwords",
+    "Description": "Change passwords for email, banking, and social media",
+    "Reminder": "Remind me tomorrow",
+    "IsComplete": false,
+    "CreatedAt": "2026-06-14 11:30"
+  }
+]
